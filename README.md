@@ -1,5 +1,7 @@
 # 常见加密算法
 
+> 博客专题页：[常见加密算法教程 · lellansin.dev](https://lellansin.dev/tutorials/ciphers/)
+
 引用、转载请标明出处。如果你觉得有帮助，可以点赞（左上角的Star）来支持博主。
 
 ## Suhidfh
